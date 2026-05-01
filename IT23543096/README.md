@@ -15,15 +15,7 @@ using **Playwright** and **Python**.
 
 ---
 
-## Folder Structure
 
-```
-IT23543096/
-├── test_automation/
-│   ├── test_automation.py          # Main Playwright automation script
-│   └── IT23543096.xlsx  # Test cases Excel file
-└── README.md
-```
 
 ---
 
